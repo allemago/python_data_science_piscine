@@ -1,0 +1,5 @@
+Dockerfile
+.dockerignore
+start.sh
+__pycache__
+.git

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ft_package"
+version = "0.0.1"
+description = "A sample test package"
+requires-python = ">=3.8"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+	{name = "eagle", email = "eagle@42.fr"}
+]
+
+[project.urls]
+homepage = "https://github.com/eagle/ft_package"
