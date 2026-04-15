@@ -1,6 +1,6 @@
 # Python Data Science Piscine
 
-A series of Python modules covering data science topics, built as part of the 42 piscine. Each module focuses on a different theme, from Python fundamentals to data manipulation and good coding practices.
+A series of Python modules covering data science topics, built as part of the 42 piscine in January. Each module focuses on a different theme, from Python fundamentals to data manipulation and good coding practices.
 
 ---
 
