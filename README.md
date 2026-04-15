@@ -1,42 +1,42 @@
-# Python Data Science Piscine 🐍
+# Python Data Science Piscine
 
-Une série de modules Python autour de la data science, réalisés dans le cadre de la piscine 42. Chaque module explore un thème différent, du strict minimum Python jusqu'à la manipulation de données et les bonnes pratiques de code.
-
----
-
-## 📁 Structure du repo
-
-### `python_0_starting` — Les bases de Python
-Premier contact avec Python : types natifs (listes, tuples, sets, dicts), formatage de dates, gestion des arguments en ligne de commande, types None/null, encodage en Morse… et pour finir, un clone de `tqdm` pour afficher une barre de progression dans le terminal.
-
-### `python_1_array` — NumPy & traitement d'images
-Calcul de l'IMC avec NumPy, manipulation de tableaux 2D, et manipulation d'images : chargement, zoom/crop, transposition, et application de filtres de couleur (rouge, vert, bleu, niveaux de gris, inversion).
-
-### `python_2_datatable` — Pandas & visualisation
-Chargement de fichiers CSV avec pandas, puis exploration de données réelles (espérance de vie, population, PIB par habitant). On génère des graphes avec matplotlib : courbes d'espérance de vie pour la France, comparaison de population entre pays, et un scatter plot espérance de vie vs revenu.
-
-### `python_3_oop` — Programmation orientée objet
-Héritage, classes abstraites, héritage en diamant… le tout illustré avec des personnages inspirés de Game of Thrones. On implémente aussi une classe `calculator` qui surcharge les opérateurs Python (`+`, `-`, `*`, `/`) et une version avec calcul de produit scalaire et opérations vectorielles.
-
-### `python_4_dod` — Décorateurs, closures & typage avancé
-Calcul de statistiques from scratch (moyenne, médiane, quartiles, écart-type, variance), closures avec la fonction `outer`, un décorateur `callLimit` qui limite le nombre d'appels à une fonction, et la génération dynamique d'une classe `Student` avec `dataclasses`.
+A series of Python modules covering data science topics, built as part of the 42 piscine. Each module focuses on a different theme, from Python fundamentals to data manipulation and good coding practices.
 
 ---
 
-## 🛠️ Langages & outils
+## Structure
+
+### `python_0_starting` — Python basics
+First contact with Python: native types (lists, tuples, sets, dicts), date formatting, command-line argument handling, None/null types, Morse encoding, and a custom clone of `tqdm` that renders a progress bar in the terminal.
+
+### `python_1_array` — NumPy and image processing
+BMI calculation with NumPy, 2D array manipulation, and image processing: loading, zooming/cropping, transposing, and applying color filters (red, green, blue, grayscale, invert).
+
+### `python_2_datatable` — Pandas and data visualization
+Loading CSV files with pandas and exploring real-world datasets (life expectancy, population, GDP per capita). Charts are generated with matplotlib: life expectancy curves for France, population comparison between countries, and a life expectancy vs. income scatter plot.
+
+### `python_3_oop` — Object-oriented programming
+Inheritance, abstract classes, diamond inheritance — illustrated with characters inspired by Game of Thrones. Also includes a `calculator` class with overloaded Python operators (`+`, `-`, `*`, `/`) and a vector calculator with dot product and element-wise operations.
+
+### `python_4_dod` — Decorators, closures and advanced typing
+Statistics from scratch (mean, median, quartiles, standard deviation, variance), closures via the `outer` function, a `callLimit` decorator that restricts the number of times a function can be called, and dynamic class generation for a `Student` type using `dataclasses`.
+
+---
+
+## Languages and tools
 
 - Python 3.10+
 - NumPy, Pandas, Matplotlib
-- Docker (certains modules)
+- Docker (some modules)
 
 ---
 
-## 🚀 Lancer les exercices
+## Running the exercises
 
-Chaque exercice est dans son propre dossier. La plupart s'exécutent directement :
+Each exercise lives in its own folder. Most can be run directly:
 
 ```bash
-python3 ex00/mon_fichier.py
+python3 ex00/my_file.py
 ```
 
-Certains modules ont un `Dockerfile` et un script `start.sh` ou `run.sh` pour lancer les exercices dans un environnement isolé.
+Some modules include a `Dockerfile` and a `start.sh` or `run.sh` script to run the exercises in an isolated environment.
